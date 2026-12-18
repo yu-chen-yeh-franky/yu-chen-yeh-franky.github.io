@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-A hand-written static GitHub Pages site (https://yu-chen-yeh-franky.github.io/) that serves as a personal landing page plus a marketing/support page for each app the author publishes. No build step, no package manager, no tests, no framework. Edit the HTML/CSS directly and push to `main`; GitHub Pages deploys it.
+A hand-written static GitHub Pages site (https://yu-chen-yeh-franky.github.io/) that serves as a personal landing page plus a marketing/support page for each app the author publishes. No build step, no package manager, no tests, no framework. Edit the HTML/CSS directly and push to `main`; `.github/workflows/pages.yml` uploads the repo root as-is (no Jekyll) and deploys it to GitHub Pages (Pages source must be set to "GitHub Actions"). Keep its actions on Node 24 majors (`checkout@v7`, `configure-pages@v6`, `upload-pages-artifact@v5`, `deploy-pages@v5`).
 
 To preview locally, open the `.html` files in a browser or run any static server from the repo root (e.g. `python -m http.server`).
 
